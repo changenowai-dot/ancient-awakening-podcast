@@ -6,7 +6,7 @@
     <atom:link href="https://changenowai-dot.github.io/ancient-awakening-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <copyright>© 2026 Ancient Awakening</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 17:46:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:49:45 +0000</lastBuildDate>
     <description>Ancient wisdom for your awakening: Carl Jung, Hermes Trismegistus, Thoth, Gnosticism, lost gospels and the esoteric meaning of sacred texts – told calmly and in depth, for listening and reflection.</description>
     <itunes:summary>Ancient wisdom for your awakening: Carl Jung, Hermes Trismegistus, Thoth, Gnosticism, lost gospels and the esoteric meaning of sacred texts – told calmly and in depth, for listening and reflection.</itunes:summary>
     <itunes:author>Ancient Awakening</itunes:author>
@@ -17,6 +17,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked owner="changenowai@proton.me">yes</podcast:locked>
+    <item>
+      <title>Ancient Gnostic Secrets of the Inner Divine Marriage</title>
+      <itunes:title>Ancient Gnostic Secrets of the Inner Divine Marriage</itunes:title>
+      <link>https://youtu.be/4Xc-SmHzNoA</link>
+      <description><![CDATA[<p>Your mind remains secretly torn between an unseen internal male and female archetype, keeping you trapped in endless external searching. Discover how ancient wisdom traditions and depth psychology mapped the hidden psychic split known as the Syzygy. Learn why you project your missing half onto romantic partners, how the ancient Gnostics understood the inner bridal chamber, and how to practicalize active imagination to unite your fragmented soul.</p><p>Watch the video: <a href="https://youtu.be/4Xc-SmHzNoA">https://youtu.be/4Xc-SmHzNoA</a></p>]]></description>
+      <content:encoded><![CDATA[<p>Your mind remains secretly torn between an unseen internal male and female archetype, keeping you trapped in endless external searching. Discover how ancient wisdom traditions and depth psychology mapped the hidden psychic split known as the Syzygy. Learn why you project your missing half onto romantic partners, how the ancient Gnostics understood the inner bridal chamber, and how to practicalize active imagination to unite your fragmented soul.</p><p>Watch the video: <a href="https://youtu.be/4Xc-SmHzNoA">https://youtu.be/4Xc-SmHzNoA</a></p>]]></content:encoded>
+      <enclosure url="https://changenowai-dot.github.io/ancient-awakening-audio-2026-11/carl-jung-and-the-syzygy-the-divine-mystery-of-opposites-5f1da1e293.mp3" length="18706956" type="audio/mpeg"/>
+      <guid isPermaLink="false">carl-jung-and-the-syzygy-the-divine-mystery-of-opposites-5f1da1e293</guid>
+      <pubDate>Sun, 29 Nov 2026 18:48:52 +0000</pubDate>
+      <itunes:duration>1558</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Hidden Ocular Bridge: Ancient Eye Protocols for Nervous System Reset</title>
       <itunes:title>The Hidden Ocular Bridge: Ancient Eye Protocols for Nervous System Reset</itunes:title>
