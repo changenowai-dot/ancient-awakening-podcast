@@ -6,7 +6,7 @@
     <atom:link href="https://changenowai-dot.github.io/ancient-awakening-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <copyright>© 2026 Ancient Awakening</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 15:30:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:34:10 +0000</lastBuildDate>
     <description>Ancient wisdom for your awakening: Carl Jung, Hermes Trismegistus, Thoth, Gnosticism, lost gospels and the esoteric meaning of sacred texts – told calmly and in depth, for listening and reflection.</description>
     <itunes:summary>Ancient wisdom for your awakening: Carl Jung, Hermes Trismegistus, Thoth, Gnosticism, lost gospels and the esoteric meaning of sacred texts – told calmly and in depth, for listening and reflection.</itunes:summary>
     <itunes:author>Ancient Awakening</itunes:author>
@@ -105,6 +105,19 @@
       <guid isPermaLink="false">carl-jung-and-the-myth-of-the-wounded-healer-1efc6f8384</guid>
       <pubDate>Sat, 14 Nov 2026 21:39:19 +0000</pubDate>
       <itunes:duration>1688</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Suppressed 7-Step Map of Human Liberation (The Alchemy of Soul)</title>
+      <itunes:title>The Suppressed 7-Step Map of Human Liberation (The Alchemy of Soul)</itunes:title>
+      <link>https://youtu.be/Umyi9DoBAyY</link>
+      <description><![CDATA[<p>Have you ever felt like you&#x27;re constantly fighting an invisible battle against your own mind? The ancient alchemists knew a secret that was far too dangerous for the ruling classes: true alchemy was never about physical gold, but a sacred blueprint to transmute your inner suffering into absolute spiritual sovereignty. In this episode, we walk through the seven deep stages of the Magnum Opus—from the burning fire of Calcination to the ultimate spiritual embodiment of Coagulation. Discover the hidden key that turns intellectual philosophy into a powerful, lived reality. Follow the channel to join a quiet, global movement of awakening souls dedicated to anchoring truth back into human consciousness.</p><p>Watch the video: <a href="https://youtu.be/Umyi9DoBAyY">https://youtu.be/Umyi9DoBAyY</a></p>]]></description>
+      <content:encoded><![CDATA[<p>Have you ever felt like you&#x27;re constantly fighting an invisible battle against your own mind? The ancient alchemists knew a secret that was far too dangerous for the ruling classes: true alchemy was never about physical gold, but a sacred blueprint to transmute your inner suffering into absolute spiritual sovereignty. In this episode, we walk through the seven deep stages of the Magnum Opus—from the burning fire of Calcination to the ultimate spiritual embodiment of Coagulation. Discover the hidden key that turns intellectual philosophy into a powerful, lived reality. Follow the channel to join a quiet, global movement of awakening souls dedicated to anchoring truth back into human consciousness.</p><p>Watch the video: <a href="https://youtu.be/Umyi9DoBAyY">https://youtu.be/Umyi9DoBAyY</a></p>]]></content:encoded>
+      <enclosure url="https://changenowai-dot.github.io/ancient-awakening-audio-2026-12/youtube-longform-a86bbabf4f.mp3" length="11462992" type="audio/mpeg"/>
+      <guid isPermaLink="false">youtube-longform-a86bbabf4f</guid>
+      <pubDate>Thu, 05 Nov 2026 19:15:00 +0000</pubDate>
+      <itunes:duration>955</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
